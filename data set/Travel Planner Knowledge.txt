@@ -1,0 +1,40 @@
+Travel Planner Knowledge Base
+
+Popular Destinations:
+Goa, Hyderabad, Mysore, Kerala, Ooty, Manali, Jaipur
+
+Goa Attractions:
+- Baga Beach
+- Calangute Beach
+- Fort Aguada
+- Dudhsagar Falls
+
+Kerala Attractions:
+- Munnar
+- Alleppey
+- Thekkady
+- Kovalam Beach
+
+Transportation Options:
+- Flight
+- Train
+- Bus
+- Taxi
+
+Accommodation Types:
+- Budget Hotel
+- Standard Hotel
+- Luxury Resort
+- Hostel
+
+Budget Guidelines:
+- Accommodation: 40%
+- Transport: 30%
+- Food: 20%
+- Miscellaneous: 10%
+
+Travel Tips:
+- Carry ID proof
+- Check weather forecast
+- Book tickets in advance
+- Keep emergency contacts
